@@ -1,0 +1,14 @@
+build/
+cmake-build-*/
+*.exe
+*.obj
+*.o
+*.dll
+*.lib
+*.log
+.env
+node_modules/
+dist/
+.vite/
+.idea/
+.vscode/
